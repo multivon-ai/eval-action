@@ -2,8 +2,7 @@
 
 This file was written on 2026-12-28 from the git tags and commits. Before
 that the repo had no changelog. Each entry below names the commit it comes
-from, so you can check it with `git show <hash>`. The moving tag `v1` points
-at the same commit as `v1.3.0`.
+from, so you can check it with `git show <hash>`.
 
 Format follows [Keep a Changelog](https://keepachangelog.com/).
 
@@ -38,8 +37,6 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
   step summary. Warn-only; it never changes the gate verdict (6070dd1).
 
 ### Fixed
-- The staleness step summary no longer repeats its heading or prints a
-  debug `_exit N_` line (4dea2d1).
 - `gate-policy`: a malformed policy file (invalid YAML, top level not a
   mapping, `gates` not a list) now prints a warning and falls back to the
   default gate rules (625d2e7).

@@ -8,7 +8,7 @@ Thanks for considering it. This is the shortest path from clone to merged PR.
 git clone https://github.com/multivon-ai/eval-action
 cd eval-action
 python3 -m venv .venv && source .venv/bin/activate
-pip install pytest pyyaml
+pip install pytest pyyaml "multivon-eval>=0.9.0,<0.10"
 ```
 
 CI runs on Python 3.10, 3.11 and 3.12 (`.github/workflows/ci.yml`), so 3.10 is
@@ -34,7 +34,9 @@ python3 -m pytest tests -q -p no:cacheprovider
 - `src/compare.py`: diffs two reports.
 - `src/gate.py`: turns the diff into PASS, FIX_THEN_MERGE or NEEDS_REWORK.
 - `src/comment.py`: builds the PR comment.
-- `tests/`: one file per module, plus `test_integration.py`.
+- `tests/`: `test_comment.py`, `test_compare.py`, `test_gate.py`,
+  `test_integration.py`, and `test_runner_baseline.py` and
+  `test_runner_staleness.py` for the runner.
 
 ## PR expectations
 
