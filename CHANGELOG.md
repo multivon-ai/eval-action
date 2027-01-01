@@ -8,6 +8,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Changed
 - README wording only, since v1.3.0 (cc6744e).
 
 ## [1.3.0] - 2026-06-13
@@ -56,6 +57,5 @@ First tagged release. The action runs an eval suite on the PR and on the
 baseline ref, compares the two reports, posts a comment and sets a gate
 verdict.
 
-### Changed
-- The Dockerfile requirement for `multivon-eval` moved from 0.6.x to
-  `>=0.9.0,<1.0` (75df836).
+The Dockerfile requirement for `multivon-eval` at this tag is `>=0.9.0,<1.0`
+(75df836; it was 0.6.x before).

@@ -8,17 +8,17 @@ Thanks for considering it. This is the shortest path from clone to merged PR.
 git clone https://github.com/multivon-ai/eval-action
 cd eval-action
 python3 -m venv .venv && source .venv/bin/activate
-pip install pytest pyyaml "multivon-eval>=0.9.0,<0.10"
+pip install pytest "PyYAML>=6.0,<7.0" "multivon-eval>=0.10.0,<1.0"
 ```
 
-CI runs on Python 3.10, 3.11 and 3.12 (`.github/workflows/ci.yml`), so 3.10 is
-the floor. The Docker image installs `multivon-eval` and `PyYAML` itself; see
-the `Dockerfile`.
+These are the ranges the `Dockerfile` installs. CI
+(`.github/workflows/ci.yml`) still installs `multivon-eval>=0.9.0,<0.10`.
+CI runs on Python 3.10, 3.11 and 3.12, so 3.10 is the floor.
 
 ## Running tests
 
 ```bash
-python3 -m pytest tests -q -p no:cacheprovider
+python3 -m pytest tests -q
 ```
 
 - Invoke via `python3 -m pytest`, not bare `pytest`, so the interpreter you
