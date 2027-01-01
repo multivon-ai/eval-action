@@ -8,6 +8,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Added
+- `CONTRIBUTING.md` and this changelog, rebuilt from the tags.
+
 ### Changed
 - README wording only, since v1.3.0 (cc6744e).
 

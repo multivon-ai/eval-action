@@ -11,7 +11,7 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install pytest "PyYAML>=6.0,<7.0" "multivon-eval>=0.10.0,<1.0"
 ```
 
-These are the ranges the `Dockerfile` installs. CI
+The multivon-eval and PyYAML ranges are the ones the `Dockerfile` installs. CI
 (`.github/workflows/ci.yml`) still installs `multivon-eval>=0.9.0,<0.10`.
 CI runs on Python 3.10, 3.11 and 3.12, so 3.10 is the floor.
 
@@ -58,7 +58,7 @@ to the same standard:
 - No claim in code, docs or the PR comment text without a test or data behind
   it.
 - Every reported measurement carries its n and a confidence interval.
-- Prefer an honest `UNKNOWN` over a confident wrong answer.
+- Prefer saying "unknown" over a confident wrong answer.
 - If a measurement catches a mistake of ours, we publish the correction,
   not just the fix.
 
